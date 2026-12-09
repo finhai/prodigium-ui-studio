@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.prodigiumui.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "prodigiumui.refmap.json",
+  "client": [
+    "GuiGraphicsBoundsMixin",
+    "FontBoundsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
